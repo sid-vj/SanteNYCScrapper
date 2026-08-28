@@ -1,4 +1,4 @@
-# Santé Pre-Opening Liquor Store Radar - NY Data Connector
+# NYC Pre-Opening Liquor Store Radar - NY Data Connector
 
 This module implements the **New York State Liquor Authority (SLA)** data connector to retrieve pending liquor license applications. It is designed to run as an Apify Actor.
 
